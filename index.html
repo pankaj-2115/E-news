@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>eNews Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<h1>📰 eNews Pro</h1>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="Search news...">
+  <button onclick="searchNews()">Search</button>
+
+  <select onchange="sortNews(this.value)">
+    <option value="">Sort</option>
+    <option value="new">Newest</option>
+    <option value="old">Oldest</option>
+  </select>
+
+  <button onclick="toggleDark()">🌙</button>
+</div>
+
+<div class="tabs">
+  <button onclick="filterCategory('india')">India</button>
+  <button onclick="filterCategory('business')">Business</button>
+  <button onclick="filterCategory('technology')">Tech</button>
+  <button onclick="filterCategory('sports')">Sports</button>
+</div>
+
+<div id="loader">Loading...</div>
+
+<div id="news"></div>
+
+<div class="pagination">
+  <button onclick="prevPage()">⬅ Prev</button>
+  <button onclick="nextPage()">Next ➡</button>
+</div>
+
+<h2>⭐ Bookmarks</h2>
+<div id="saved"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

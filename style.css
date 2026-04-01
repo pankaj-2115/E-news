@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+  background: url("https://images.unsplash.com/photo-1504711434969-e33886168f5c") no-repeat center/cover;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  z-index: -1;
+}
+
+h1 {
+  text-align: center;
+}
+
+.controls, .tabs {
+  text-align: center;
+  margin: 15px;
+}
+
+input, select, button {
+  padding: 8px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+#news, #saved {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#loader {
+  text-align: center;
+  display: none;
+}
+
+.pagination {
+  text-align: center;
+}
+
+.dark {
+  background: black;
+}
